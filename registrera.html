@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrera – SSBF Färdtjänst</title>
+    <meta name="description" content="Registrera ny användare för färdtjänstresa digitalt.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>
+      <a href="index.html" class="header-link">
+        SSBF Färdtjänst
+      </a>
+    </h1>
+  </header>
+
+  <main class="booking-container">
+    <h2>Registrera ny användare</h2>
+
+    <form class="booking-box" aria-label="Registrera ny användare">
+
+      <label for="email" class="sr-only">E-post</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="E-post"
+        required
+        autocomplete="email">
+
+      <label for="code" class="sr-only">Valideringskod från kommunen</label>
+      <input
+        type="text"
+        id="code"
+        placeholder="Valideringskod från kommunen"
+        required>
+
+      <label for="password" class="sr-only">Välj lösenord</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Välj lösenord"
+        required
+        autocomplete="new-password">
+
+      <label for="password-repeat" class="sr-only">Upprepa valt lösenord</label>
+      <input
+        type="password"
+        id="password-repeat"
+        placeholder="Upprepa valt lösenord"
+        required
+        autocomplete="new-password">
+
+      <a href="registrerad.html"
+         class="btn"
+         role="button"
+         aria-label="Skapa konto">
+        Skapa Konto
+      </a>
+
+      <a href="index.html" class="btn">
+        Tillbaka
+      </a>
+
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>Kontakta oss: 076 - 666 66 67</p>
+  </footer>
+
+</body>
+</html>

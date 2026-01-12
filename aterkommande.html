@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boka Återkommande Färd – SSBF Färdtjänst</title>
+  <meta name="description" content="Boka återkommande färdtjänstresor digitalt.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1><a href="index.html" class="header-link">SSBF Färdtjänst</a></h1>
+  </header>
+
+  <main class="booking-container">
+    <h2>Boka återkommande färdtjänstresa</h2>
+
+    <form class="booking-box">
+      <input type="text" placeholder="Upphämtningsadress">
+      <input type="text" placeholder="Destination">
+      <label for="datum">Datum för resa:</label>
+      <input id="datum" type="date">
+
+      <label for="tid">Tid för upphämtning:</label>
+      <input id="tid" type="time">
+
+      <!-- Återkommande val -->
+      <label for="recurrence">Återkommande:</label>
+      <select id="recurrence" name="recurrence">
+        <option value="" disabled selected>Välj intervall</option>
+        <option value="dagligen">Varje dag</option>
+        <option value="vardagar">Varje vardag (måndag–fredag)</option>
+        <option value="veckovis">En gång i veckan</option>
+        <option value="manadens">En gång i månaden</option>
+      </select>
+
+      <!-- Checkboxar med fieldset + legend -->
+      <fieldset class="checkbox-group">
+        <legend class="sr-only">Specifika behov under färden</legend>
+
+        <label>
+          <input type="checkbox" id="rullator">
+          Jag använder rullator
+        </label>
+
+        <label>
+          <input type="checkbox" id="rullstol">
+          Jag använder rullstol
+        </label>
+
+        <label>
+          <input type="checkbox" id="ledsagare">
+          Jag reser med ledsagare/assistent
+        </label>
+      </fieldset>
+
+      <!-- Övriga önskemål -->
+      <div class="extra-request">
+        <label for="ovriga-onskemal">Övriga önskemål för färden:</label>
+        <textarea id="ovriga-onskemal"
+          placeholder="Exempel: Behöver hjälp från porten, särskilda instruktioner till chauffören..."
+          rows="4"></textarea>
+      </div>
+
+      <!-- Länkar som knappar -->
+      <a href="bokade.html" class="btn">Boka Resa</a>
+      <a href="index.html" class="btn">Tillbaka</a>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>Kontakta oss: 076 - 666 66 67</p>
+  </footer>
+
+</body>
+
+</html>

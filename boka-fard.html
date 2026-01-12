@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boka Färd – SSBF Färdtjänst</title>
+  <meta name="description" content="Boka en färdtjänstresa digitalt via SSBF Färdtjänst.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1><a href="index.html" class="header-link">SSBF Färdtjänst</a></h1>
+  </header>
+
+  <main class="booking-container">
+    <h2>Boka färd</h2>
+
+    <form class="booking-box">
+      <label for="upphamtning">Upphämtningsadress:</label>
+      <input id="upphamtning" type="text" placeholder="Upphämtningsadress">
+
+      <label for="destination">Destination:</label>
+      <input id="destination" type="text" placeholder="Destination">
+
+      <label for="datum">Datum för resa:</label>
+      <input id="datum" type="date">
+
+      <label for="tid">Tid för upphämtning:</label>
+      <input id="tid" type="time">
+
+      <fieldset class="checkbox-group">
+        <legend class="sr-only">Specifika behov under färden</legend>
+
+        <label>
+          <input type="checkbox" id="rullator">
+          Jag använder rullator
+        </label>
+
+        <label>
+          <input type="checkbox" id="rullstol">
+          Jag använder rullstol
+        </label>
+
+        <label>
+          <input type="checkbox" id="ledsagare">
+          Jag reser med ledsagare/assistent
+        </label>
+      </fieldset>
+
+      <div class="extra-request">
+        <label for="ovriga-onskemal">Övriga önskemål för färden:</label>
+        <textarea id="ovriga-onskemal"
+          placeholder="Exempel: Jag behöver hjälp från porten, särskilda instruktioner till chauffören, etc..."
+          rows="4"></textarea>
+      </div>
+
+      <a href="bokad.html" class="btn">Boka Resa</a>
+      <a href="index.html" class="btn">Tillbaka</a>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>Kontakta oss: 076 - 666 66 67</p>
+  </footer>
+
+</body>
+
+</html>
